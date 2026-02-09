@@ -42,19 +42,19 @@ By leveraging **Google's Gemini 3** (with its massive context window and advance
 
 ```mermaid
 graph TD
-    User[User 👩‍💻] -->|Uploads PDF / Enters DOI| Frontend[Frontend (React) ⚛️]
-    Frontend -->|API Requests| Backend[Backend (FastAPI) 🐍]
+    User["User 👩‍💻"] -->|"Uploads PDF / Enters DOI"| Frontend["Frontend (React) ⚛️"]
+    Frontend -->|"API Requests"| Backend["Backend (FastAPI) 🐍"]
     
     subgraph "Backend Services"
-        Backend -->|Paper Metadata| SemScholar[Semantic Scholar API 📚]
-        Backend -->|Reasoning & Extraction| Gemini[Google Gemini API 🧠]
-        Backend -->|Web Search (Fallback)| Serper[Serper API 🌍]
+        Backend -->|"Paper Metadata"| SemScholar["Semantic Scholar API 📚"]
+        Backend -->|"Reasoning & Extraction"| Gemini["Google Gemini API 🧠"]
+        Backend -->|"Web Search (Fallback)"| Serper["Serper API 🌍"]
         
-        Gemini -->|Analysis Result| Backend
+        Gemini -->|"Analysis Result"| Backend
     end
     
-    Backend -->|JSON Graph Data| Frontend
-    Frontend -->|Visual Graph| User
+    Backend -->|"JSON Graph Data"| Frontend
+    Frontend -->|"Visual Graph"| User
 ```
 
 ## 📝 Prerequisites
