@@ -4,7 +4,13 @@
 
 ![Project Banner](thumbnail.png)
 
-[![Watch the video](https://img.youtube.com/vi/4ZBpi_KvDyY/0.jpg)](https://youtu.be/4ZBpi_KvDyY)
+### 🎥 Watch the Demo
+
+Check out the project in action:
+
+<a href="https://youtu.be/4ZBpi_KvDyY" target="_blank">
+ <img src="https://img.youtube.com/vi/4ZBpi_KvDyY/0.jpg" alt="Watch the video" width="100%" />
+</a>
 
 ## 🚀 Overview
 
