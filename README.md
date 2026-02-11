@@ -4,6 +4,8 @@
 
 ![Project Banner](thumbnail.png)
 
+[![Watch the video](https://img.youtube.com/vi/4ZBpi_KvDyY/0.jpg)](https://youtu.be/4ZBpi_KvDyY)
+
 ## 🚀 Overview
 
 The **AI Research Archaeologist** is a powerful tool designed to help researchers trace the "ancestry" of scientific papers. It acts as a detective, uncovering the missing links and evolution of ideas across generations of research.
